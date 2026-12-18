@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:13:14.417075Z",
-  "week_label": "Semana de 12/12/2026",
+  "generated_at": "2026-12-18T17:55:52.417842Z",
+  "week_label": "Semana de 18/12/2026",
   "tracks": [
     {
       "artist": "Felipe e Rodrigo",
@@ -29,7 +29,7 @@
       "in_both": true,
       "total_streams": 21503974,
       "rank": 2,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0274d0b1bff38ab6c67aaa0641",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -44,7 +44,7 @@
       "in_both": true,
       "total_streams": 15596760,
       "rank": 3,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221359df20091c130a5771dd0",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -59,7 +59,7 @@
       "in_both": true,
       "total_streams": 15445003,
       "rank": 4,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021752731e20851c0dc53c2b27",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -74,7 +74,7 @@
       "in_both": false,
       "total_streams": 14902536,
       "rank": 5,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c92c4e9886cd10bc559149e9",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c92c4e9886cd10bc559149e9",
       "genre": "outros"
     },
     {
@@ -89,7 +89,7 @@
       "in_both": true,
       "total_streams": 12727740,
       "rank": 6,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c942f2d212484ee53db9b73",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -104,7 +104,7 @@
       "in_both": true,
       "total_streams": 10170219,
       "rank": 7,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a59608eb6c89f0f618b4e128",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -119,7 +119,7 @@
       "in_both": true,
       "total_streams": 9906692,
       "rank": 8,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0258cd2ec75d9e36240cad9dce",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0258cd2ec75d9e36240cad9dce",
       "genre": "outros"
     },
     {
@@ -134,7 +134,7 @@
       "in_both": true,
       "total_streams": 9729465,
       "rank": 9,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025cf8f3597d53a7b88aaf7c08",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025cf8f3597d53a7b88aaf7c08",
       "genre": "outros"
     },
     {
@@ -164,7 +164,7 @@
       "in_both": true,
       "total_streams": 8930717,
       "rank": 11,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abee4fe3c7900628e21a07d5",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -194,7 +194,7 @@
       "in_both": true,
       "total_streams": 8716653,
       "rank": 13,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd6a20fcede386d2d3de6f91",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -209,7 +209,7 @@
       "in_both": true,
       "total_streams": 8452805,
       "rank": 14,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e81e4e067ee4858ad3f79d1",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028e81e4e067ee4858ad3f79d1",
       "genre": "outros"
     },
     {
@@ -224,7 +224,7 @@
       "in_both": true,
       "total_streams": 7334435,
       "rank": 15,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02867df5a2716b08bccb4a6666",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -239,7 +239,7 @@
       "in_both": false,
       "total_streams": 7266752,
       "rank": 16,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0264d67a38445d60b86be64c92",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -254,7 +254,7 @@
       "in_both": true,
       "total_streams": 7049808,
       "rank": 17,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d5f00c853be5debb5eba851",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -269,7 +269,7 @@
       "in_both": true,
       "total_streams": 6914329,
       "rank": 18,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b335fa375ab39cf2bee69850",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b335fa375ab39cf2bee69850",
       "genre": "outros"
     },
     {
@@ -284,7 +284,7 @@
       "in_both": true,
       "total_streams": 6305710,
       "rank": 19,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028aaa4695080f0c43c0e06a27",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028aaa4695080f0c43c0e06a27",
       "genre": "outros"
     },
     {
@@ -314,7 +314,7 @@
       "in_both": true,
       "total_streams": 6194345,
       "rank": 21,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ede6a29e3b312fba44c9c8f9",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -344,7 +344,7 @@
       "in_both": true,
       "total_streams": 5886319,
       "rank": 23,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b62a952841dd3828c821eddc",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -359,7 +359,7 @@
       "in_both": true,
       "total_streams": 5837495,
       "rank": 24,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02377be24b2bac2fb47c5270e7",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -389,7 +389,7 @@
       "in_both": true,
       "total_streams": 5748507,
       "rank": 26,
-      "thumbnail_url": "https://i.scdn.co/image/b1ac5282eb45742a92fb55d313f772df354c9121",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -404,7 +404,7 @@
       "in_both": true,
       "total_streams": 5615250,
       "rank": 27,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ede6a29e3b312fba44c9c8f9",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -419,7 +419,7 @@
       "in_both": true,
       "total_streams": 5469673,
       "rank": 28,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a59608eb6c89f0f618b4e128",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -449,7 +449,7 @@
       "in_both": true,
       "total_streams": 5326868,
       "rank": 30,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021381f350c5f7f620ee69a622",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021381f350c5f7f620ee69a622",
       "genre": "outros"
     },
     {
@@ -464,7 +464,7 @@
       "in_both": true,
       "total_streams": 5085032,
       "rank": 31,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0215cd2b464ad524c2c15c2033",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0215cd2b464ad524c2c15c2033",
       "genre": "outros"
     },
     {
@@ -494,7 +494,7 @@
       "in_both": true,
       "total_streams": 4643503,
       "rank": 33,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cf6383db6a97f750b12e909",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -509,7 +509,7 @@
       "in_both": true,
       "total_streams": 4537256,
       "rank": 34,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b335fa375ab39cf2bee69850",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -524,7 +524,7 @@
       "in_both": false,
       "total_streams": 4437261,
       "rank": 35,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd2004e8b5648236665ffca1",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -539,7 +539,7 @@
       "in_both": true,
       "total_streams": 4391483,
       "rank": 36,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ff932c2dcd38600e7d097e09",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -569,7 +569,7 @@
       "in_both": false,
       "total_streams": 4119436,
       "rank": 38,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027d15bb3c44dcdb8ee83da779",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027d15bb3c44dcdb8ee83da779",
       "genre": "outros"
     },
     {
@@ -584,7 +584,7 @@
       "in_both": true,
       "total_streams": 4075358,
       "rank": 39,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f221c29c4f39a54cc58cc92c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -599,7 +599,7 @@
       "in_both": false,
       "total_streams": 3997651,
       "rank": 40,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02da128239d910be0fde78c64e",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da128239d910be0fde78c64e",
       "genre": "outros"
     },
     {
@@ -614,7 +614,7 @@
       "in_both": true,
       "total_streams": 3989320,
       "rank": 41,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021e42309a44c00c5e1e81203d",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -629,7 +629,7 @@
       "in_both": true,
       "total_streams": 3916574,
       "rank": 42,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ea8c31c9f8657e8c3812eb28",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -674,7 +674,7 @@
       "in_both": true,
       "total_streams": 3819299,
       "rank": 45,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6c1db32c9b68f4659795763",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c6c1db32c9b68f4659795763",
       "genre": "outros"
     },
     {
@@ -689,7 +689,7 @@
       "in_both": false,
       "total_streams": 3792819,
       "rank": 46,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6484de66163643d6b617051",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f6484de66163643d6b617051",
       "genre": "outros"
     },
     {
@@ -704,7 +704,7 @@
       "in_both": true,
       "total_streams": 3757450,
       "rank": 47,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ba22c87c3148dce9c95ad7bb",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -719,7 +719,7 @@
       "in_both": false,
       "total_streams": 3743055,
       "rank": 48,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac000b0eb901d7b13637b744",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -734,7 +734,7 @@
       "in_both": false,
       "total_streams": 3634804,
       "rank": 49,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022352886a6fab375db431d2a7",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -749,7 +749,7 @@
       "in_both": true,
       "total_streams": 3608463,
       "rank": 50,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ee537ae8731698c90d30bde6",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ee537ae8731698c90d30bde6",
       "genre": "outros"
     },
     {
@@ -764,7 +764,7 @@
       "in_both": true,
       "total_streams": 3583180,
       "rank": 51,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0c3e71bee4c3311877f0f8b",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -779,7 +779,7 @@
       "in_both": true,
       "total_streams": 3548950,
       "rank": 52,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029135c41b1da1eecd682c4dc6",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -794,7 +794,7 @@
       "in_both": false,
       "total_streams": 3503549,
       "rank": 53,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ceceddd7d35d246007bb4c8",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026ceceddd7d35d246007bb4c8",
       "genre": "outros"
     },
     {
@@ -809,7 +809,7 @@
       "in_both": false,
       "total_streams": 3357907,
       "rank": 54,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f267127d3fd0ad1126b4226",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f267127d3fd0ad1126b4226",
       "genre": "outros"
     },
     {
@@ -854,7 +854,7 @@
       "in_both": true,
       "total_streams": 3234835,
       "rank": 57,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02140cfe115eace6a5290bd641",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -869,7 +869,7 @@
       "in_both": false,
       "total_streams": 3202977,
       "rank": 58,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02733360369483263e6745ca3c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -884,7 +884,7 @@
       "in_both": true,
       "total_streams": 3174665,
       "rank": 59,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d308b7683cf5aad72ca2ef9",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d308b7683cf5aad72ca2ef9",
       "genre": "outros"
     },
     {
@@ -944,7 +944,7 @@
       "in_both": false,
       "total_streams": 3112105,
       "rank": 63,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025856830b78bbf4343b930538",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -959,7 +959,7 @@
       "in_both": false,
       "total_streams": 3109566,
       "rank": 64,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0258e9fc141502de6ec780b0f9",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -974,7 +974,7 @@
       "in_both": true,
       "total_streams": 3007139,
       "rank": 65,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0251f1bdb15406e4706081c00d",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -989,7 +989,7 @@
       "in_both": true,
       "total_streams": 2986045,
       "rank": 66,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023d2e759809761471cb1191cc",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1004,7 +1004,7 @@
       "in_both": false,
       "total_streams": 2982848,
       "rank": 67,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e03373778d8d3696647cd6e",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026e03373778d8d3696647cd6e",
       "genre": "outros"
     },
     {
@@ -1019,7 +1019,7 @@
       "in_both": true,
       "total_streams": 2976308,
       "rank": 68,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bde3897aae673f657b6a622a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1049,7 +1049,7 @@
       "in_both": false,
       "total_streams": 2840979,
       "rank": 70,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02913acca0cb744abe6551fb5b",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1064,7 +1064,7 @@
       "in_both": false,
       "total_streams": 2782871,
       "rank": 71,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1109,7 +1109,7 @@
       "in_both": false,
       "total_streams": 2715074,
       "rank": 74,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0236208c1e6e028f99bad0b26f",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1124,7 +1124,7 @@
       "in_both": false,
       "total_streams": 2678058,
       "rank": 75,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02733360369483263e6745ca3c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1139,7 +1139,7 @@
       "in_both": false,
       "total_streams": 2645395,
       "rank": 76,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0251b22c9a616f49cb2e881f45",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1154,7 +1154,7 @@
       "in_both": false,
       "total_streams": 2642029,
       "rank": 77,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d55863f5ab4da5c1dd75a15d",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1229,7 +1229,7 @@
       "in_both": false,
       "total_streams": 2550164,
       "rank": 82,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0210f008e8b5fda6a55bcb8cd7",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1289,7 +1289,7 @@
       "in_both": false,
       "total_streams": 2508150,
       "rank": 86,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f8fc839361eacee6af4af11a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1319,7 +1319,7 @@
       "in_both": false,
       "total_streams": 2475830,
       "rank": 88,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f9bd5c8d712d53d04b95f2b",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e97f8ae9c3bbfc6830f58ffd",
       "genre": "outros"
     },
     {
@@ -1364,7 +1364,7 @@
       "in_both": false,
       "total_streams": 2383822,
       "rank": 91,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8b8208b2a82af143adcc0bf",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d8b8208b2a82af143adcc0bf",
       "genre": "outros"
     },
     {
@@ -1394,7 +1394,7 @@
       "in_both": false,
       "total_streams": 2371464,
       "rank": 93,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a72b3416feba47ae2d6a1c73",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a72b3416feba47ae2d6a1c73",
       "genre": "outros"
     },
     {
@@ -1424,7 +1424,7 @@
       "in_both": false,
       "total_streams": 2339955,
       "rank": 95,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02027954f6c73503cdf880f7bb",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1439,7 +1439,7 @@
       "in_both": false,
       "total_streams": 2323432,
       "rank": 96,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1574,7 +1574,7 @@
       "in_both": false,
       "total_streams": 2152989,
       "rank": 105,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021eb5e996639036a49b09f1e5",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021eb5e996639036a49b09f1e5",
       "genre": "outros"
     },
     {
@@ -1604,7 +1604,7 @@
       "in_both": false,
       "total_streams": 2126566,
       "rank": 107,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025cc64d4066cf6ce2ad924cdc",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1619,7 +1619,7 @@
       "in_both": false,
       "total_streams": 2125318,
       "rank": 108,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c9ff322ca67960c0ab70d1dd",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c9ff322ca67960c0ab70d1dd",
       "genre": "outros"
     },
     {
@@ -1649,7 +1649,7 @@
       "in_both": false,
       "total_streams": 2084053,
       "rank": 110,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025f46bc8a4692e3d7d356181e",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1664,7 +1664,7 @@
       "in_both": false,
       "total_streams": 2083012,
       "rank": 111,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc07fab36cc6cfdfc415fbb3",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1679,7 +1679,7 @@
       "in_both": false,
       "total_streams": 2077935,
       "rank": 112,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02baafc8d498fbea540a3911da",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1694,7 +1694,7 @@
       "in_both": false,
       "total_streams": 2077812,
       "rank": 113,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c89ff3434d85f33354c929b8",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1754,7 +1754,7 @@
       "in_both": false,
       "total_streams": 2036829,
       "rank": 117,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0247955b951c6a89e1e5a6777a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1784,7 +1784,7 @@
       "in_both": false,
       "total_streams": 2015632,
       "rank": 119,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cfd76bebca322466aa288f34",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1799,7 +1799,7 @@
       "in_both": false,
       "total_streams": 1983154,
       "rank": 120,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024453a73d31d7a3fd8a23e0c9",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024453a73d31d7a3fd8a23e0c9",
       "genre": "outros"
     },
     {
@@ -1829,7 +1829,7 @@
       "in_both": false,
       "total_streams": 1960417,
       "rank": 122,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0265011a39c058a0c0b3f580d4",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1844,7 +1844,7 @@
       "in_both": false,
       "total_streams": 1942049,
       "rank": 123,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d856de25c19b8d3ab027c17b",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0271ba816e519a748af6008b89",
       "genre": "outros"
     },
     {
@@ -1889,7 +1889,7 @@
       "in_both": false,
       "total_streams": 1913076,
       "rank": 126,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d39c0f49b24880ad8328d78",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1919,7 +1919,7 @@
       "in_both": false,
       "total_streams": 1895648,
       "rank": 128,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025856830b78bbf4343b930538",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025856830b78bbf4343b930538",
       "genre": "outros"
     },
     {
@@ -1949,7 +1949,7 @@
       "in_both": false,
       "total_streams": 1883014,
       "rank": 130,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b6e7e3c36da82692dca0217f",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -1994,7 +1994,7 @@
       "in_both": false,
       "total_streams": 1866281,
       "rank": 133,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ea8c31c9f8657e8c3812eb28",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2054,7 +2054,7 @@
       "in_both": false,
       "total_streams": 1840091,
       "rank": 137,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294ad1a4114b16c9a415b39d1",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2069,7 +2069,7 @@
       "in_both": false,
       "total_streams": 1829908,
       "rank": 138,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023efe3edf84802f7c257fce93",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2099,7 +2099,7 @@
       "in_both": false,
       "total_streams": 1804747,
       "rank": 140,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a59608eb6c89f0f618b4e128",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2114,7 +2114,7 @@
       "in_both": false,
       "total_streams": 1802946,
       "rank": 141,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fbc511f06ead485aece7e955",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2144,7 +2144,7 @@
       "in_both": false,
       "total_streams": 1794265,
       "rank": 143,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed849933967eb01f42b8cc27",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2159,7 +2159,7 @@
       "in_both": false,
       "total_streams": 1788080,
       "rank": 144,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02deb164b57dd85d716ba3f252",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2204,7 +2204,7 @@
       "in_both": false,
       "total_streams": 1761162,
       "rank": 147,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc30739db462c6bb0375807c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2309,7 +2309,7 @@
       "in_both": false,
       "total_streams": 1713405,
       "rank": 154,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026871f3c5c8238f18a9ba88f7",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026871f3c5c8238f18a9ba88f7",
       "genre": "outros"
     },
     {
@@ -2354,7 +2354,7 @@
       "in_both": false,
       "total_streams": 1686660,
       "rank": 157,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020fb9893ab0fa3c18c160a56d",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2399,7 +2399,7 @@
       "in_both": false,
       "total_streams": 1681803,
       "rank": 160,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0205a570ecbb6a8097d13e881a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2429,7 +2429,7 @@
       "in_both": false,
       "total_streams": 1656761,
       "rank": 162,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02144899d34dca33f91b1e7f3e",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2489,7 +2489,7 @@
       "in_both": false,
       "total_streams": 1639306,
       "rank": 166,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0238e8ac10726959baebe47884",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2504,7 +2504,7 @@
       "in_both": false,
       "total_streams": 1622452,
       "rank": 167,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280b1cf0534814dc383147e47",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2519,7 +2519,7 @@
       "in_both": false,
       "total_streams": 1608246,
       "rank": 168,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fea1ba85f7f4f57f51e32985",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020844ff55eecd5e32ea57da47",
       "genre": "outros"
     },
     {
@@ -2564,7 +2564,7 @@
       "in_both": false,
       "total_streams": 1596429,
       "rank": 171,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022592fd485bd1db25be325b3b",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2579,7 +2579,7 @@
       "in_both": false,
       "total_streams": 1593333,
       "rank": 172,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239833b5940945cf013e8406c",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0239833b5940945cf013e8406c",
       "genre": "outros"
     },
     {
@@ -2594,7 +2594,7 @@
       "in_both": false,
       "total_streams": 1592862,
       "rank": 173,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029fe1c4dea8fdbb452b66b271",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2624,7 +2624,7 @@
       "in_both": false,
       "total_streams": 1585600,
       "rank": 175,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029fe1c4dea8fdbb452b66b271",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029fe1c4dea8fdbb452b66b271",
       "genre": "outros"
     },
     {
@@ -2639,7 +2639,7 @@
       "in_both": false,
       "total_streams": 1575402,
       "rank": 176,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025645e61562deebdda78755b6",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025645e61562deebdda78755b6",
       "genre": "outros"
     },
     {
@@ -2654,7 +2654,7 @@
       "in_both": false,
       "total_streams": 1571334,
       "rank": 177,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e8ffa26e1628a753afaf76d",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2669,7 +2669,7 @@
       "in_both": false,
       "total_streams": 1562736,
       "rank": 178,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0241f166032f17817683c63acb",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0241f166032f17817683c63acb",
       "genre": "outros"
     },
     {
@@ -2684,7 +2684,7 @@
       "in_both": false,
       "total_streams": 1561474,
       "rank": 179,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aa907829c64106772bba53dd",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2744,7 +2744,7 @@
       "in_both": false,
       "total_streams": 1541772,
       "rank": 183,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a602766a53a1827a4b5ed315",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2774,7 +2774,7 @@
       "in_both": false,
       "total_streams": 1526943,
       "rank": 185,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f267127d3fd0ad1126b4226",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f267127d3fd0ad1126b4226",
       "genre": "outros"
     },
     {
@@ -2789,7 +2789,7 @@
       "in_both": false,
       "total_streams": 1519194,
       "rank": 186,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02482726462bee31aa41a8bada",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2819,7 +2819,7 @@
       "in_both": false,
       "total_streams": 1518206,
       "rank": 188,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024fec784515ecf882a795a648",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024fec784515ecf882a795a648",
       "genre": "outros"
     },
     {
@@ -2849,7 +2849,7 @@
       "in_both": false,
       "total_streams": 1514149,
       "rank": 190,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fbbcdc1d9d247f1ee19c524a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2864,7 +2864,7 @@
       "in_both": false,
       "total_streams": 1512445,
       "rank": 191,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221df2d24e9023ab872a72b67",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2894,7 +2894,7 @@
       "in_both": false,
       "total_streams": 1508102,
       "rank": 193,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aec9c3ee1750f0860b1d2235",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2909,7 +2909,7 @@
       "in_both": false,
       "total_streams": 1499153,
       "rank": 194,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b1e8a9fa2c21159ea637b766",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2939,7 +2939,7 @@
       "in_both": false,
       "total_streams": 1481457,
       "rank": 196,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02986844db25ce9aea2267e3ae",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2969,7 +2969,7 @@
       "in_both": false,
       "total_streams": 1458166,
       "rank": 198,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4269d5be3c93b4a28e24edd",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2984,7 +2984,7 @@
       "in_both": false,
       "total_streams": 1442111,
       "rank": 199,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -2999,7 +2999,7 @@
       "in_both": false,
       "total_streams": 1435564,
       "rank": 200,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f678dfce3405c8d2f786b73f",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3014,7 +3014,7 @@
       "in_both": false,
       "total_streams": 1432595,
       "rank": 201,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0295615fab0b775890670668ee",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3029,7 +3029,7 @@
       "in_both": false,
       "total_streams": 1423588,
       "rank": 202,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
       "genre": "outros"
     },
     {
@@ -3044,7 +3044,7 @@
       "in_both": false,
       "total_streams": 1418372,
       "rank": 203,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aedf2bb1081cd9f3e9fe985c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3074,7 +3074,7 @@
       "in_both": false,
       "total_streams": 1414328,
       "rank": 205,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02177e66b7c0cfb9ad11b0fe97",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3089,7 +3089,7 @@
       "in_both": false,
       "total_streams": 1412408,
       "rank": 206,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
       "genre": "outros"
     },
     {
@@ -3104,7 +3104,7 @@
       "in_both": false,
       "total_streams": 1406630,
       "rank": 207,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208de532f22086d1fa54240c6",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3119,7 +3119,7 @@
       "in_both": false,
       "total_streams": 1395708,
       "rank": 208,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f267127d3fd0ad1126b4226",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3134,7 +3134,7 @@
       "in_both": false,
       "total_streams": 1392952,
       "rank": 209,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023dc3a85dad0ff6e999ed6551",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3149,7 +3149,7 @@
       "in_both": false,
       "total_streams": 1385107,
       "rank": 210,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3164,7 +3164,7 @@
       "in_both": false,
       "total_streams": 1381800,
       "rank": 211,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02525edab604386ce3fce89cc5",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3224,7 +3224,7 @@
       "in_both": false,
       "total_streams": 1369711,
       "rank": 215,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0250ff0f63e65c6eac6e7a5b97",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0250ff0f63e65c6eac6e7a5b97",
       "genre": "outros"
     },
     {
@@ -3239,7 +3239,7 @@
       "in_both": false,
       "total_streams": 1368154,
       "rank": 216,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf0274eee19f81a9d9462db8",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3254,7 +3254,7 @@
       "in_both": false,
       "total_streams": 1368030,
       "rank": 217,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029276a996605bd1a9fcdd1563",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3269,7 +3269,7 @@
       "in_both": false,
       "total_streams": 1367018,
       "rank": 218,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0860cf0a98e09663c82290c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3299,7 +3299,7 @@
       "in_both": false,
       "total_streams": 1361965,
       "rank": 220,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020f91729d8550f80bccccdd5a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3314,7 +3314,7 @@
       "in_both": false,
       "total_streams": 1361562,
       "rank": 221,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cee63dca528bdb38334d329b",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3329,7 +3329,7 @@
       "in_both": false,
       "total_streams": 1353443,
       "rank": 222,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d579eaed3b9dca549611c41",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3344,7 +3344,7 @@
       "in_both": false,
       "total_streams": 1350173,
       "rank": 223,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5ca21b956c1d0118f651877",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3359,7 +3359,7 @@
       "in_both": false,
       "total_streams": 1349169,
       "rank": 224,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cb98f69e53e890fd816e81f2",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3374,7 +3374,7 @@
       "in_both": false,
       "total_streams": 1345281,
       "rank": 225,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239578dd23985bebadf09a799",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3389,7 +3389,7 @@
       "in_both": false,
       "total_streams": 1345131,
       "rank": 226,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c4af9f49f2c276dca687ced",
+      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c4af9f49f2c276dca687ced",
       "genre": "outros"
     },
     {
@@ -3434,7 +3434,7 @@
       "in_both": false,
       "total_streams": 1336251,
       "rank": 229,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023de551dbc8f4805702110011",
       "genre": "outros"
     },
     {
@@ -3449,7 +3449,7 @@
       "in_both": false,
       "total_streams": 1333167,
       "rank": 230,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025729faf96431459c2750896f",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3464,7 +3464,7 @@
       "in_both": false,
       "total_streams": 1330326,
       "rank": 231,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239833b5940945cf013e8406c",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3494,7 +3494,7 @@
       "in_both": false,
       "total_streams": 1297748,
       "rank": 233,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221abbbb12bdff228230a3a46",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3554,7 +3554,7 @@
       "in_both": false,
       "total_streams": 1282418,
       "rank": 237,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a4362ef6429c2c80ff0cfc05",
+      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4362ef6429c2c80ff0cfc05",
       "genre": "outros"
     },
     {
@@ -3569,7 +3569,7 @@
       "in_both": false,
       "total_streams": 1280904,
       "rank": 238,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c41e9113accd254115b6f433",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3599,7 +3599,7 @@
       "in_both": false,
       "total_streams": 1277220,
       "rank": 240,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0209b716849855b3040d457dfa",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3629,7 +3629,7 @@
       "in_both": false,
       "total_streams": 1267808,
       "rank": 242,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eda9478c39a21e1cdc6609ca",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3644,7 +3644,7 @@
       "in_both": false,
       "total_streams": 1263045,
       "rank": 243,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4362ef6429c2c80ff0cfc05",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3659,7 +3659,7 @@
       "in_both": false,
       "total_streams": 1259167,
       "rank": 244,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ea581f6963d14d477207234",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3674,7 +3674,7 @@
       "in_both": false,
       "total_streams": 1257882,
       "rank": 245,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cafe12f23fbdec4fe89a662a",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3689,7 +3689,7 @@
       "in_both": false,
       "total_streams": 1256984,
       "rank": 246,
-      "thumbnail_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02800ebc6f7b457f363809be8e",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
@@ -3704,7 +3704,7 @@
       "in_both": false,
       "total_streams": 1254421,
       "rank": 247,
-      "thumbnail_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c77d5744a4cf572db8b9ce82",
+      "thumbnail_url": "",
       "genre": "outros"
     },
     {
